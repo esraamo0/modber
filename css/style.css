@@ -896,3 +896,199 @@ header .header-content .online {
     font-weight: bold;
     margin-top: 4px;
 }
+
+
+.transactions-card {
+    min-width: 0;
+    overflow: hidden;
+}
+
+.transactions-card .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: thin;
+}
+
+.transactions-card table {
+    min-width: 640px;
+}
+
+@media (max-width: 1400px) {
+    .dashboard aside .title h1 {
+        font-size: 40px;
+    }
+
+    .dashboard aside .sidebar-nav a {
+        font-size: 16px;
+    }
+
+    .header-content .title h1 {
+        font-size: 38px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .dashboard aside .title h1 {
+        font-size: 32px;
+    }
+
+    .dashboard aside .title p {
+        font-size: 13px;
+    }
+
+    .dashboard aside .sidebar-nav a {
+        font-size: 15px;
+    }
+
+    .dashboard .dashboard-grid h2,
+    .dashboard-grid2 h2 {
+        font-size: 18px;
+    }
+}
+
+
+@media (max-width: 1024px) {
+
+    html,
+    body {
+        overflow-x: hidden;
+    }
+
+    .dashboard aside {
+        display: none;
+    }
+
+    header {
+        position: static;
+        width: auto;
+        margin: 16px;
+    }
+
+    .dashboard-content {
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+        padding: 0 16px 24px;
+    }
+
+    .dashboard .summary-cards,
+    .dashboard .dashboard-grid,
+    .dashboard-grid2 {
+        position: static;
+        width: 100%;
+    }
+
+    .dashboard .summary-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+
+    .dashboard .summary-cards .cards {
+        grid-column: auto;
+    }
+
+    .dashboard .dashboard-grid,
+    .dashboard-grid2 {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+
+    .dashboard .dashboard-grid .cards,
+    .dashboard-grid2>.cards {
+        grid-column: auto;
+        grid-row: auto;
+    }
+
+    .recent-activities .inner>div {
+        max-width: 100% !important;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .header-content .title h1 {
+        font-size: 30px;
+    }
+
+    .dashboard .summary-cards {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .recent-activities .add-card .row>.col-md-2 {
+        flex: 0 0 auto;
+        width: 16.6667%;
+    }
+
+    .recent-activities .add-card .row>.col-md-10 {
+        flex: 0 0 auto;
+        width: 83.3333%;
+    }
+
+    .payment-methods .card-container {
+        width: 100%;
+        max-width: 300px;
+        margin-inline: auto;
+    }
+
+    .income-vs-expenses .chart .week {
+        width: auto;
+        flex: 1;
+    }
+}
+
+@media (max-width: 576px) {
+    header {
+        margin: 10px;
+    }
+
+    .dashboard-content {
+        padding: 0 10px 20px;
+    }
+
+    .header-content .title h1 {
+        font-size: 24px;
+    }
+
+    .header-content .online,
+    .header-content .title span {
+        display: none;
+    }
+
+    .icon {
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
+    }
+
+    .left-side .card {
+        width: auto;
+    }
+
+    .left-side .card .col-md-8 {
+        display: none;
+    }
+
+    .left-side .card .img-card {
+        width: 40px;
+    }
+
+    .dashboard .cards.p-4,
+    .dashboard-grid2 .cards.p-4 {
+        padding: 16px !important;
+    }
+
+    .dashboard .dashboard-grid h2,
+    .dashboard-grid2 h2 {
+        font-size: 16px;
+    }
+
+    .income-vs-expenses .chart .week .bars .bar {
+        width: 12px;
+    }
+
+    .income-vs-expenses .chart .week p {
+        font-size: 11px;
+    }
+}
